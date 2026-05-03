@@ -3,7 +3,7 @@ package Classes;
 import java.util.ArrayList;
 
 public class Cliente implements Comparable<Cliente>{
-	
+
 	 private String nome;
 	 private String cpf;
 	 private String telefone;
@@ -67,5 +67,5 @@ public class Cliente implements Comparable<Cliente>{
 	 public String toString() {
 	        return nome + " (CPF: " + cpf + ")";
 	    }
-	 
+
 }

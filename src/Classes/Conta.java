@@ -1,23 +1,23 @@
 package Classes;
 
-public abstract class Conta implements Transacao{	
+public abstract class Conta implements Transacao{
 	 private static int contador = 1;
 	 private String numero;
 	 private Cliente titular;
 	 protected double saldo;
-	 
+
 	 public Conta(Cliente titular) {
 		this.numero = String.format("%08d", contador++);
 		this.titular = titular;
 	 }
-	 
+
 	 public abstract boolean sacar(double valor);
 	 public abstract boolean transferir(Conta destino, double valor);
 
 	 public void depositar(double valor) {
 		 saldo += valor;
 	 };
-	 
+
 	 public String getNumero() {
 		 return numero;
 	 }
@@ -41,5 +41,5 @@ public abstract class Conta implements Transacao{
 	        return "Conta nº " + numero +
 	                " | Titular: " + (titular != null ? titular.getNome() : "Sem titular") +" | Saldo: R$ " + String.format("%.2f", saldo);
 	    }
-	 
+
 }
